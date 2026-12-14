@@ -1,5 +1,5 @@
 /* =========================================================
-   Nikkah invitation · Dr. Jishad Badsha & Chanjal Shamsu
+   Nikkah invitation · Dr. Jihad Badsha & Chanjal Shamsu
    Edit the details below — everything else updates itself.
    ========================================================= */
 const CONFIG = {
@@ -105,9 +105,9 @@ addEventListener("pointerdown", (e) => {
   const f = (d) => d.toISOString().replace(/[-:]/g, "").replace(/\.\d{3}/, "");
   const q = new URLSearchParams({
     action: "TEMPLATE",
-    text: "Nikkah · Jishad & Chanjal",
+    text: "Nikkah · Jihad & Chanjal",
     dates: `${f(s)}/${f(e)}`,
-    details: "Join us for the Nikkah of Dr. Jishad Badsha & Chanjal Shamsu. May Allah bless this union.",
+    details: "Join us for the Nikkah of Dr. Jihad Badsha & Chanjal Shamsu. May Allah bless this union.",
     location: [CONFIG.venueName, CONFIG.venueAddress].filter(Boolean).join(", "),
   });
   $("#cal-btn").href = "https://calendar.google.com/calendar/render?" + q;
@@ -410,7 +410,7 @@ gsap.from(".cd", { y: 24, autoAlpha: 0, duration: 0.9, stagger: 0.12, ease: "pow
     buzz(20);
     if (k === "yes") heartBurst(r.left + r.width / 2, r.top + r.height / 2, 20, ["#7a1f2b", "#b8394b", "#b8893b"]);
     if (CONFIG.rsvpWhatsApp) {
-      const t = k === "yes" ? "Assalamu alaikum! Insha Allah I'll be attending the Nikkah of Jishad & Chanjal." : "Assalamu alaikum! Sorry, I won't be able to attend the Nikkah of Jishad & Chanjal. Duas for you both.";
+      const t = k === "yes" ? "Assalamu alaikum! Insha Allah I'll be attending the Nikkah of Jihad & Chanjal." : "Assalamu alaikum! Sorry, I won't be able to attend the Nikkah of Jihad & Chanjal. Duas for you both.";
       setTimeout(() => open(`https://wa.me/${CONFIG.rsvpWhatsApp}?text=${encodeURIComponent(t)}`, "_blank"), 600);
     }
   }));

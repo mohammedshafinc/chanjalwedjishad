@@ -1,6 +1,6 @@
 # weddinginvite
 
-Animated Nikkah invitation for Dr. Jishad Badsha & Chanjal Shamsu — 25 December 2026.
+Animated Nikkah invitation for Dr. Jihad Badsha & Chanjal Shamsu — 25 December 2026.
 
 Mobile-first, built with plain HTML/CSS and GSAP (ScrollTrigger).
 
